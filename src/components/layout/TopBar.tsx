@@ -7,7 +7,7 @@
 import { Link, useNavigate } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import * as LucideIcons from 'lucide-react';
-const { Sun, Moon, User, LogOut, Check, Menu, Sparkles, Search } = LucideIcons;
+const { Sun, Moon, User, LogOut, Check, Menu, Search } = LucideIcons;
 import { Button } from '@/components/ui/button';
 import { CommandPalette } from '@/components/common/CommandPalette';
 import {
@@ -172,16 +172,6 @@ export function TopBar() {
                     </DropdownMenuItem>
                   ))}
                 </DropdownMenuGroup>
-                <DropdownMenuSeparator />
-              </>
-            )}
-
-            {edition !== 'enterprise' && (
-              <>
-                <DropdownMenuItem onClick={() => setUpsellOpen(true)}>
-                  <Sparkles className="mr-2 h-4 w-4" />
-                  {t('tryEnterprise', 'Try Enterprise')}
-                </DropdownMenuItem>
                 <DropdownMenuSeparator />
               </>
             )}

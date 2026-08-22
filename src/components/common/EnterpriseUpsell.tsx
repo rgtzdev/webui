@@ -35,11 +35,6 @@ export function EnterpriseUpsell({ open, onClose }: EnterpriseUpsellProps) {
           <Button variant="outline" onClick={onClose}>
             {t('common.close')}
           </Button>
-          <Button asChild>
-            <a href="https://license.stalw.art/trial" target="_blank" rel="noopener noreferrer">
-              {t('enterprise.trialButton')}
-            </a>
-          </Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>
