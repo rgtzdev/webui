@@ -8,7 +8,7 @@ import { useEffect, useSyncExternalStore } from 'react';
 import { useTranslation } from 'react-i18next';
 import { getLogoState, loadLogoOnce, subscribeToLogo } from '@/lib/logoCache';
 
-export function DefaultLogo() {
+export function DefaultLogo({ className = 'h-7' }: { className?: string }) {
   const { t } = useTranslation();
   // rgtz.dev wordmark, same as the terminal site: mustard, amber dot, MAIL subline.
   return (
@@ -16,7 +16,7 @@ export function DefaultLogo() {
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 280 72"
       aria-label={t('logo.stalwartAlt', 'rgtz.dev mail')}
-      className="h-7 w-auto max-w-[320px]"
+      className={`${className} w-auto max-w-[320px]`}
     >
       <defs>
         <linearGradient id="rgtz-rule" x1="0" x2="1" y1="0" y2="0">
@@ -44,7 +44,7 @@ export function DefaultLogo() {
   );
 }
 
-export default function Logo() {
+export default function Logo({ className = 'h-7' }: { className?: string }) {
   const { t } = useTranslation();
   const logo = useSyncExternalStore(subscribeToLogo, getLogoState, getLogoState);
 
@@ -53,12 +53,12 @@ export default function Logo() {
   }, []);
 
   if (logo.status === 'custom') {
-    return <img src={logo.url} alt={t('logo.alt', 'Logo')} className="h-7 w-auto max-w-[220px] object-contain" />;
+    return <img src={logo.url} alt={t('logo.alt', 'Logo')} className={`${className} w-auto max-w-[220px] object-contain`} />;
   }
 
   if (logo.status === 'loading') {
-    return <span className="block h-7 w-[140px]" aria-hidden="true" />;
+    return <span className={`block ${className} w-[140px]`} aria-hidden="true" />;
   }
 
-  return <DefaultLogo />;
+  return <DefaultLogo className={className} />;
 }
