@@ -32,21 +32,8 @@ export function EnterpriseUpsell({ open, onClose }: EnterpriseUpsellProps) {
           <DialogDescription>{t('enterprise.trialDescription')}</DialogDescription>
         </DialogHeader>
         <DialogFooter className="gap-2 sm:items-center">
-          <a
-            href="https://stalw.art/compare#why-isnt-feature-x-open-source"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-center text-xs text-muted-foreground underline-offset-4 hover:underline sm:mr-auto sm:text-left"
-          >
-            {t('enterprise.whyNotFree')}
-          </a>
           <Button variant="outline" onClick={onClose}>
             {t('common.close')}
-          </Button>
-          <Button asChild>
-            <a href="https://license.stalw.art/trial" target="_blank" rel="noopener noreferrer">
-              {t('enterprise.trialButton')}
-            </a>
           </Button>
         </DialogFooter>
       </DialogContent>

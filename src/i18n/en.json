@@ -131,13 +131,12 @@
     "seconds": "Seconds"
   },
   "enterprise": {
-    "featureDisabled": "This feature requires an Enterprise license.",
-    "trialTitle": "Unlock Enterprise Features",
-    "trialDescription": "Get access to advanced features including multi-tenancy, AI-powered spam filtering, alerts, and more.",
+    "featureDisabled": "This feature is not enabled on rgtz.dev mail.",
+    "trialTitle": "Not available in this edition",
+    "trialDescription": "This feature is part of the upstream enterprise edition and is not enabled on rgtz.dev mail.",
     "trialButton": "Start 30-Day Free Trial",
-    "requestTrial": "Request a free trial to unlock this feature.",
-    "ossHidden": "This feature is not available in the open-source edition.",
-    "whyNotFree": "Why is this not free?"
+    "requestTrial": "Not enabled on rgtz.dev mail.",
+    "ossHidden": "This feature is not available in the open-source edition."
   },
   "errorBoundary": {
     "title": "Something went wrong",
