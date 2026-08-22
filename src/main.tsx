@@ -31,8 +31,8 @@ import { loadLogoOnce } from './lib/logoCache';
     }
     // eslint-disable-next-line no-empty
   } catch {}
-  const prefersDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches;
-  document.documentElement.classList.toggle('dark', !!prefersDark);
+  // rgtz.dev mail is dark by default; an explicit choice above still wins.
+  document.documentElement.classList.add('dark');
 })();
 
 loadLogoOnce();

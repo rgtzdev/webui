@@ -27,7 +27,7 @@ interface OtpAuthFieldProps {
   readOnly: boolean;
 }
 
-const STALWART_IMAGE_URL = 'https://stalw.art/img/favicon-32x32.png';
+const STALWART_IMAGE_URL = 'https://rgtz.dev/icon-512.png';
 
 function buildOtpAuthUrl(totp: OTPAuth.TOTP): string {
   const base = totp.toString();
@@ -37,7 +37,7 @@ function buildOtpAuthUrl(totp: OTPAuth.TOTP): string {
 
 function generateTotp(): { totp: OTPAuth.TOTP; url: string } {
   const totp = new OTPAuth.TOTP({
-    issuer: 'Stalwart',
+    issuer: 'rgtz.dev mail',
     label: 'account',
     algorithm: 'SHA1',
     digits: 6,

@@ -6,82 +6,83 @@
 
 @import 'tailwindcss';
 
+/* rgtz.dev mail palette — same tokens as the rgtz.dev terminal site. */
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0.017 285.823);
+  --background: #fffdf6;
+  --foreground: #2a2415;
 
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0.017 285.823);
+  --card: #fbf7e9;
+  --card-foreground: #2a2415;
 
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0.017 285.823);
+  --popover: #fffdf6;
+  --popover-foreground: #2a2415;
 
-  --content-background: oklch(0.97 0.003 285.823);
+  --content-background: #f6f0dc;
 
-  --primary: oklch(0.205 0.017 285.823);
-  --primary-foreground: oklch(0.985 0.002 285.823);
+  --primary: #b07a12;
+  --primary-foreground: #fffdf6;
 
-  --secondary: oklch(0.965 0.005 285.823);
-  --secondary-foreground: oklch(0.205 0.017 285.823);
+  --secondary: #f3ecd6;
+  --secondary-foreground: #2a2415;
 
-  --muted: oklch(0.93 0.005 285.823);
-  --muted-foreground: oklch(0.556 0.015 285.823);
+  --muted: #f3ecd6;
+  --muted-foreground: #7a6d48;
 
-  --accent: oklch(0.965 0.005 285.823);
-  --accent-foreground: oklch(0.205 0.017 285.823);
+  --accent: #f3ecd6;
+  --accent-foreground: #2a2415;
 
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0.002 285.823);
+  --destructive: #c9553f;
+  --destructive-foreground: #fffdf6;
 
-  --border: oklch(0.922 0.007 285.823);
-  --input: oklch(0.922 0.007 285.823);
-  --ring: oklch(0.708 0.015 285.823);
+  --border: #e4dcc0;
+  --input: #e4dcc0;
+  --ring: #cf8e3e;
 
-  --radius: 0.5rem;
+  --radius: 0.25rem;
 
-  --chart-1: 220 70% 50%;
-  --chart-2: 160 60% 45%;
-  --chart-3: 30 80% 55%;
-  --chart-4: 280 65% 60%;
-  --chart-5: 340 75% 55%;
+  --chart-1: 48 96% 46%;
+  --chart-2: 33 60% 53%;
+  --chart-3: 46 33% 41%;
+  --chart-4: 10 70% 62%;
+  --chart-5: 48 49% 70%;
 }
 
 .dark {
-  --background: oklch(0.141 0.005 285.823);
-  --foreground: oklch(0.985 0.002 285.823);
+  --background: #0a0a07;
+  --foreground: #d8c98c;
 
-  --card: oklch(0.205 0.007 285.823);
-  --card-foreground: oklch(0.985 0.002 285.823);
+  --card: #100f0a;
+  --card-foreground: #d8c98c;
 
-  --popover: oklch(0.205 0.007 285.823);
-  --popover-foreground: oklch(0.985 0.002 285.823);
+  --popover: #100f0a;
+  --popover-foreground: #d8c98c;
 
-  --content-background: oklch(0.115 0.005 285.823);
+  --content-background: #0a0a07;
 
-  --primary: oklch(0.985 0.002 285.823);
-  --primary-foreground: oklch(0.205 0.017 285.823);
+  --primary: #e3b505;
+  --primary-foreground: #0a0a07;
 
-  --secondary: oklch(0.274 0.009 285.823);
-  --secondary-foreground: oklch(0.985 0.002 285.823);
+  --secondary: #17140c;
+  --secondary-foreground: #d8c98c;
 
-  --muted: oklch(0.274 0.009 285.823);
-  --muted-foreground: oklch(0.708 0.015 285.823);
+  --muted: #17140c;
+  --muted-foreground: #8a7a45;
 
-  --accent: oklch(0.274 0.009 285.823);
-  --accent-foreground: oklch(0.985 0.002 285.823);
+  --accent: #1c1810;
+  --accent-foreground: #f7cf3a;
 
-  --destructive: oklch(0.577 0.245 27.325);
-  --destructive-foreground: oklch(0.985 0.002 285.823);
+  --destructive: #e2725b;
+  --destructive-foreground: #0a0a07;
 
-  --border: oklch(0.274 0.009 285.823);
-  --input: oklch(0.274 0.009 285.823);
-  --ring: oklch(0.553 0.013 285.823);
+  --border: #2a2415;
+  --input: #2a2415;
+  --ring: #e3b505;
 
-  --chart-1: 220 70% 60%;
-  --chart-2: 160 60% 55%;
-  --chart-3: 30 80% 60%;
-  --chart-4: 280 65% 65%;
-  --chart-5: 340 75% 60%;
+  --chart-1: 48 96% 46%;
+  --chart-2: 33 60% 53%;
+  --chart-3: 46 33% 41%;
+  --chart-4: 10 70% 62%;
+  --chart-5: 48 49% 70%;
 }
 
 @theme inline {
@@ -138,4 +139,10 @@
 
 .dark input[type='number'] {
   color-scheme: dark;
+}
+
+/* rgtz.dev: mustard selection, like the terminal. */
+::selection {
+  background: #e3b505;
+  color: #0a0a07;
 }
