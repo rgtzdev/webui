@@ -32,8 +32,8 @@ function applyThemeClass(theme: Theme) {
 export const useUIStore = create<UIState>()(
   persist(
     (set, get) => ({
-      theme:
-        typeof window !== 'undefined' && window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light',
+      // rgtz.dev mail is dark by default; the toggle persists an explicit choice.
+      theme: 'dark',
       sidebarOpen: typeof window !== 'undefined' ? (window.matchMedia?.('(min-width: 768px)').matches ?? true) : true,
       activeSection: '',
 
