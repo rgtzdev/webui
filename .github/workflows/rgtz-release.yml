@@ -1,10 +1,11 @@
 # rgtz.dev mail: build the branded admin UI and publish webui.zip on a rolling
-# GitHub release ("rgtz-mail"), so hosts can fetch it at a stable URL.
+# GitHub release named after the branch. "rgtz-mail" is the stable URL hosts fetch;
+# rgtz-mail-* branches publish their own release to test without touching it.
 name: rgtz webui release
 
 on:
   push:
-    branches: [rgtz-mail]
+    branches: [rgtz-mail, 'rgtz-mail-*']
   workflow_dispatch:
 
 permissions:
@@ -26,6 +27,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view rgtz-mail >/dev/null 2>&1 \
-            || gh release create rgtz-mail --title "rgtz.dev mail admin UI" --notes "Rolling build of branch rgtz-mail." --target "$GITHUB_SHA"
-          gh release upload rgtz-mail webui.zip --clobber
+          r="$GITHUB_REF_NAME"
+          gh release view "$r" >/dev/null 2>&1 \
+            || gh release create "$r" --title "rgtz.dev mail admin UI ($r)" --notes "Rolling build of branch $r." --target "$GITHUB_SHA"
+          gh release upload "$r" webui.zip --clobber
